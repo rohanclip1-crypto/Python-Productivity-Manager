@@ -1,0 +1,9 @@
+task_id,title,category,priority,status,hours_spent,date
+101,Complete Linux Lab Report,Academics,High,Completed,2.5,2026-12-01
+102,Practice Python Lists and Dicts,Coding,High,Completed,3.0,2026-12-02
+103,Morning Stretching and Workout,Health,Medium,Completed,1.0,2026-12-03
+104,Revise Data Science Basics,Academics,High,Pending,1.5,2026-12-04
+105,Build GitHub Portfolio Page,Projects,Medium,Completed,2.0,2026-12-05
+106,Solve Pandas DataFrame Exercises,Coding,High,Completed,2.5,2026-12-06
+107,Prepare CS Capstone Viva Notes,Academics,Low,Pending,1.0,2026-12-07
+108,Clean Up Laptop Project Folders,Personal,Low,Completed,0.5,2026-12-08
